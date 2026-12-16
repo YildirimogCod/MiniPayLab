@@ -26,3 +26,18 @@ Checkout & Payment domain'inde (3D Secure, Stok/Kupon, PSP, MockBank, Webhook, I
 | `PaymentGateway.Api` | `http://localhost:5103` |
 | `MockBank.Api` | `http://localhost:5104` |
 | `LogAi.Api` | `http://localhost:5050` |
+| `PostgreSQL 16` (4 DB) | `localhost:5433` |
+| `Adminer` | `http://localhost:8081` |
+| `Redis 7` | `localhost:6379` |
+| `Redis Insight` | `http://localhost:5540` |
+| `Redpanda (Kafka)` | `localhost:19092` |
+| `Redpanda Console` | `http://localhost:8082` |
+
+## Altyapıyı Ayağa Kaldırma
+
+```powershell
+docker compose up -d
+```
+
+- **PostgreSQL kullanıcı / şifre:** `minipay` / `minipay_dev_password` (4 izole DB: `checkout_db`, `inventory_db`, `payment_db`, `mockbank_db`)
+- Not: Lokal `5432` portundaki Postgres ile çakışmaması için Docker Postgres host portu `5433` olarak ayarlanmıştır.
